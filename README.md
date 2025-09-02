@@ -14,6 +14,12 @@ ProcNetScope is a lightweight .NET 8 / C# 12 console tool that maps active TCP c
 
 ---
 
+## 🖥️ Console Output example
+<img width="648" height="762" alt="image" src="https://github.com/user-attachments/assets/376015da-edc6-4965-8844-2bed31cedb0b" />
+
+
+---
+
 ## ⚙️ Features
 
 - ✅ Simple synchronous implementation
